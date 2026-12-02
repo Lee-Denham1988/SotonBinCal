@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.user
+# Browser captures contain cookies/session tokens
+*.har
